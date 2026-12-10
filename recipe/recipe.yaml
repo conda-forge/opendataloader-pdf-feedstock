@@ -1,5 +1,5 @@
 context:
-  version: "2.5.25"
+  version: "2.6.0"
 
 package:
   name: opendataloader-pdf
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/opendataloader-pdf/opendataloader_pdf-${{ version }}.tar.gz
-  sha256: 99b38b96b1768966884cb7fd86aa7190b3ca4c8c78812a0f4e9336c91c6a4e99
+  sha256: 053e201a31d1b94b28968cb775809f7356913416a6f504b8aa2d5ea49a676b92
 
 build:
   noarch: python
